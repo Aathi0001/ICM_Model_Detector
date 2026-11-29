@@ -1,0 +1,139 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Define some basic styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.home_social {
+  transform: unset;
+  top: unset;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  flex-direction: row;
+  box-shadow: 4px 0 8px rgba(0, 0, 0, 0.3);
+  padding: 16px 0;
+  justify-content: center;
+}
+
+.home_social-icon {
+  margin: 0 32px;
+}
+
+.home_social-icon a {
+  margin: 12px 0;
+  transition: 500ms;
+}
+
+/* Style the main content container */
+.content {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  margin: 20px 0;
+}
+
+#title {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.main-content-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.img {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333;
+}
+
+/* Style the comment container */
+.comment-container {
+  background-color: #f0f0f0;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  margin-top: 20px;
+}
+
+.comment-container h2 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+#commentInput {
+  width: 100%;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 40px;
+  margin-bottom: 10px;
+}
+
+.comment-container .send {
+  background-color: #8400ff;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.comment-container .send:hover {
+  background-color: #0056b3;
+  cursor: pointer;
+}
+
+/* Styles for smaller screens (max-width: 768px) */
+@media screen and (max-width: 768px) {
+  .comment-container .send {
+    background-color: #8400ff;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  .home_social {
+    flex-direction: row; /* Display icons in a row for smaller screens */
+    justify-content: space-between;
+    padding: 0 10px; /* Add some spacing on the sides */
+  }
+  
+  .home_social-icon {
+    margin: 0;
+  }
+  
+  .home_social-icon img {
+    max-width: 24px; /* Adjust icon size for smaller screens */
+  }
+}
+

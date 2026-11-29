@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRAVEL</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  </head>
+  <body>
+    <div class="home_social">
+      <a href="#" class="home_social-icon" data-aos="fade-down" data-aos-delay="200">
+          <img src="{{ url_for('static', filename='assets/Img/facebook.png') }}" alt="facebook">
+      </a>
+      <a href="#" class="home_social-icon" data-aos="fade-down" data-aos-delay="250">
+          <img src="{{ url_for('static', filename='assets/Img/instagram.png') }}" alt="instagram">
+      </a>
+      <a href="#" class="home_social-icon" data-aos="fade-down" data-aos-delay="300">
+          <img src="{{ url_for('static', filename='assets/Img/twitter.png') }}" alt="twitter">
+      </a>
+      <a href="#" class="home_social-icon" data-aos="fade-down" data-aos-delay="350">
+          <img src="{{ url_for('static', filename='assets/Img/github.png') }}" alt="github">
+      </a>
+  </div>
+
+    <div class="content">
+      <h1 id="title">{{ place.name }}</h1>
+      <div class="main-content-container">
+        <img class="img" src="{{ url_for('get_image', image_id=place.id) }}" alt="{{ place.name }}">
+        <p>{{ place.des }}</p>
+      </div>
+    </div>
+
+    <div class="comment-container">
+      <h2>Comments</h2>
+      <div class="container">
+        <form method="POST">
+          <input id="commentInput" name="comment_text" type="text" placeholder="Add a comment...">
+          <button class="material-symbols-outlined send"type="submit">Add</button>
+        </form>
+      </div>
+      <!--<div id="comments">
+        <ul>
+          {% for comment in comments %}
+            <li>{{ comment }}</li>
+          {% endfor %}
+        </ul>
+      </div>-->
+    </div>
+</body>
+</html>
